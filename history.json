@@ -1393,6 +1393,15 @@
     "TorrentLeech Matches": 0
    },
    "keywords": {}
+  },
+  {
+   "date": "2026-12-10",
+   "topics": {
+    "TorrentLeech Matches": 2
+   },
+   "keywords": {
+    "digger": 2
+   }
   }
  ]
 }
