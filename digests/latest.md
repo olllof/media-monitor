@@ -1,6 +1,6 @@
-# 📰 Digest Media — 2026-12-23
+# 📰 Digest Media — 2026-12-24
 
-_0 berita cocok · 750 artikel dipindai dari 1 feed · dibuat 23 Dec 2026 09:03 WIB_
+_0 berita cocok · 995 artikel dipindai dari 1 feed · dibuat 24 Dec 2026 09:20 WIB_
 
 Tidak ada berita yang cocok dengan topik hari ini.
 
