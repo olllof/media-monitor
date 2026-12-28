@@ -1,7 +1,62 @@
 {
- "date": "2026-12-27",
- "generated_at": "27 Dec 2026 08:19 WIB",
- "topics": [],
+ "date": "2026-12-28",
+ "generated_at": "28 Dec 2026 08:59 WIB",
+ "topics": [
+  {
+   "name": "TorrentLeech Matches",
+   "items": [
+    {
+     "title": "Digger 2026 GERMAN DL 2160p WEB H265-MGE",
+     "link": "https://www.torrentleech.org/rss/download/241914238/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.2160p.WEB.H265-MGE.torrent",
+     "source": "TorrentLeech",
+     "published": "2026-12-28T00:34:31+00:00",
+     "keywords": [
+      "digger"
+     ],
+     "also_reported_by": [
+      {
+       "source": "TorrentLeech",
+       "link": "https://www.torrentleech.org/rss/download/241914237/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.1080p.WEB.H264-MGE.torrent"
+      },
+      {
+       "source": "TorrentLeech",
+       "link": "https://www.torrentleech.org/rss/download/241914236/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.2160p.HDR.DV.WEB.H265-MGE.torrent"
+      }
+     ]
+    },
+    {
+     "title": "Digger 2026 HDR 2160p WEB H265-MEE",
+     "link": "https://www.torrentleech.org/rss/download/241914249/6d95fb188e79ce16f8e5/Digger.2026.HDR.2160p.WEB.H265-MEE.torrent",
+     "source": "TorrentLeech",
+     "published": "2026-12-28T00:47:47+00:00",
+     "keywords": [
+      "digger"
+     ],
+     "also_reported_by": [
+      {
+       "source": "TorrentLeech",
+       "link": "https://www.torrentleech.org/rss/download/241914234/6d95fb188e79ce16f8e5/Digger.2026.2160p.WEB.H265-MEE.torrent"
+      }
+     ]
+    },
+    {
+     "title": "Digger 2026 1080p WEB H264-MEE",
+     "link": "https://www.torrentleech.org/rss/download/241914225/6d95fb188e79ce16f8e5/Digger.2026.1080p.WEB.H264-MEE.torrent",
+     "source": "TorrentLeech",
+     "published": "2026-12-28T00:21:55+00:00",
+     "keywords": [
+      "digger"
+     ],
+     "also_reported_by": [
+      {
+       "source": "TorrentLeech",
+       "link": "https://www.torrentleech.org/rss/download/241914221/6d95fb188e79ce16f8e5/Digger.2026.720p.WEB.H264-MEE.torrent"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "feeds": [
   {
    "name": "TorrentLeech",
