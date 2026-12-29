@@ -1,58 +1,64 @@
 {
- "date": "2026-12-28",
- "generated_at": "28 Dec 2026 08:59 WIB",
+ "date": "2026-12-29",
+ "generated_at": "29 Dec 2026 11:10 WIB",
  "topics": [
   {
    "name": "TorrentLeech Matches",
    "items": [
     {
-     "title": "Digger 2026 GERMAN DL 2160p WEB H265-MGE",
-     "link": "https://www.torrentleech.org/rss/download/241914238/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.2160p.WEB.H265-MGE.torrent",
+     "title": "Digger 2026 GERMAN DL 1080p WEB H264 REPACK-MGE",
+     "link": "https://www.torrentleech.org/rss/download/241914972/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.1080p.WEB.H264.REPACK-MGE.torrent",
      "source": "TorrentLeech",
-     "published": "2026-12-28T00:34:31+00:00",
+     "published": "2026-12-28T17:53:53+00:00",
      "keywords": [
       "digger"
      ],
      "also_reported_by": [
       {
        "source": "TorrentLeech",
-       "link": "https://www.torrentleech.org/rss/download/241914237/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.1080p.WEB.H264-MGE.torrent"
-      },
-      {
-       "source": "TorrentLeech",
-       "link": "https://www.torrentleech.org/rss/download/241914236/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.2160p.HDR.DV.WEB.H265-MGE.torrent"
+       "link": "https://www.torrentleech.org/rss/download/241914665/6d95fb188e79ce16f8e5/Digger.2026.REPACK.1080p.WEB.H264-MEE.torrent"
       }
      ]
     },
     {
-     "title": "Digger 2026 HDR 2160p WEB H265-MEE",
-     "link": "https://www.torrentleech.org/rss/download/241914249/6d95fb188e79ce16f8e5/Digger.2026.HDR.2160p.WEB.H265-MEE.torrent",
+     "title": "Digger 1080p WEBRip AV1-0RANGE",
+     "link": "https://www.torrentleech.org/rss/download/241915328/6d95fb188e79ce16f8e5/Digger.1080p.WEBRip.AV1-0RANGE.torrent",
      "source": "TorrentLeech",
-     "published": "2026-12-28T00:47:47+00:00",
+     "published": "2026-12-29T02:54:00+00:00",
      "keywords": [
       "digger"
      ],
-     "also_reported_by": [
-      {
-       "source": "TorrentLeech",
-       "link": "https://www.torrentleech.org/rss/download/241914234/6d95fb188e79ce16f8e5/Digger.2026.2160p.WEB.H265-MEE.torrent"
-      }
-     ]
+     "also_reported_by": []
     },
     {
-     "title": "Digger 2026 1080p WEB H264-MEE",
-     "link": "https://www.torrentleech.org/rss/download/241914225/6d95fb188e79ce16f8e5/Digger.2026.1080p.WEB.H264-MEE.torrent",
+     "title": "Digger 2026 1080p AMZN WEBRip AAC5 1 HEVC 10bit-MRWHISKERS",
+     "link": "https://www.torrentleech.org/rss/download/241914789/6d95fb188e79ce16f8e5/Digger.2026.1080p.AMZN.WEBRip.AAC5.1.HEVC.10bit-MRWHISKERS.torrent",
      "source": "TorrentLeech",
-     "published": "2026-12-28T00:21:55+00:00",
+     "published": "2026-12-28T13:30:35+00:00",
      "keywords": [
       "digger"
      ],
-     "also_reported_by": [
-      {
-       "source": "TorrentLeech",
-       "link": "https://www.torrentleech.org/rss/download/241914221/6d95fb188e79ce16f8e5/Digger.2026.720p.WEB.H264-MEE.torrent"
-      }
-     ]
+     "also_reported_by": []
+    },
+    {
+     "title": "Digger 2026 1080p WEBRip 10Bit DDP5 1 x265-NeoNoir",
+     "link": "https://www.torrentleech.org/rss/download/241914562/6d95fb188e79ce16f8e5/Digger.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir.torrent",
+     "source": "TorrentLeech",
+     "published": "2026-12-28T07:29:46+00:00",
+     "keywords": [
+      "digger"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Digger 2026 1080p AMZN WEB-DL DD+5 1 H 264-playWEB",
+     "link": "https://www.torrentleech.org/rss/download/241914413/6d95fb188e79ce16f8e5/Digger.2026.1080p.AMZN.WEB-DL.DD+5.1.H.264-playWEB.torrent",
+     "source": "TorrentLeech",
+     "published": "2026-12-28T04:14:50+00:00",
+     "keywords": [
+      "digger"
+     ],
+     "also_reported_by": []
     }
    ]
   }
