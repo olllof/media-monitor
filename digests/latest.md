@@ -1,19 +1,17 @@
-# 📰 Digest Media — 2026-12-29
+# 📰 Digest Media — 2026-12-30
 
-_5 berita cocok · 959 artikel dipindai dari 1 feed · dibuat 29 Dec 2026 11:10 WIB_
+_4 berita cocok · 716 artikel dipindai dari 1 feed · dibuat 30 Dec 2026 09:33 WIB_
 
-## TorrentLeech Matches (5) ↑
+## TorrentLeech Matches (4) ↑
 
-- 🔥 **[Digger 2026 GERMAN DL 1080p WEB H264 REPACK-MGE](https://www.torrentleech.org/rss/download/241914972/6d95fb188e79ce16f8e5/Digger.2026.GERMAN.DL.1080p.WEB.H264.REPACK-MGE.torrent)** — TorrentLeech · 29 Dec 00:53 WIB · kata kunci: **digger**
-  > Category: Foreign - Seeders: 63 - Leechers: 2
-- **[Digger 1080p WEBRip AV1-0RANGE](https://www.torrentleech.org/rss/download/241915328/6d95fb188e79ce16f8e5/Digger.1080p.WEBRip.AV1-0RANGE.torrent)** — TorrentLeech · 29 Dec 09:54 WIB · kata kunci: **digger**
-  > Category: WEBRip - Seeders: 9 - Leechers: 1
-- **[Digger 2026 1080p AMZN WEBRip AAC5 1 HEVC 10bit-MRWHISKERS](https://www.torrentleech.org/rss/download/241914789/6d95fb188e79ce16f8e5/Digger.2026.1080p.AMZN.WEBRip.AAC5.1.HEVC.10bit-MRWHISKERS.torrent)** — TorrentLeech · 28 Dec 20:30 WIB · kata kunci: **digger**
-  > Category: WEBRip - Seeders: 118 - Leechers: 0
-- **[Digger 2026 1080p WEBRip 10Bit DDP5 1 x265-NeoNoir](https://www.torrentleech.org/rss/download/241914562/6d95fb188e79ce16f8e5/Digger.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir.torrent)** — TorrentLeech · 28 Dec 14:29 WIB · kata kunci: **digger**
-  > Category: WEBRip - Seeders: 756 - Leechers: 3
-- **[Digger 2026 1080p AMZN WEB-DL DD+5 1 H 264-playWEB](https://www.torrentleech.org/rss/download/241914413/6d95fb188e79ce16f8e5/Digger.2026.1080p.AMZN.WEB-DL.DD+5.1.H.264-playWEB.torrent)** — TorrentLeech · 28 Dec 11:14 WIB · kata kunci: **digger**
-  > Category: WEBRip - Seeders: 1529 - Leechers: 7
+- 🔥 **[Digger 2026 2160p MA WEB-DL DDP5 1 Atmos DV H 265-BYNDR](https://www.torrentleech.org/rss/download/241916015/6d95fb188e79ce16f8e5/Digger.2026.2160p.MA.WEB-DL.DDP5.1.Atmos.DV.H.265-BYNDR.torrent)** — TorrentLeech · 30 Dec 09:03 WIB · kata kunci: **digger**
+  > Category: 4K - Seeders: 69 - Leechers: 22
+- 🔥 **[Digger 2026 iNTERNAL HDR 2160p WEB h265-ETHEL](https://www.torrentleech.org/rss/download/241915591/6d95fb188e79ce16f8e5/Digger.2026.iNTERNAL.HDR.2160p.WEB.h265-ETHEL.torrent)** — TorrentLeech · 29 Dec 20:23 WIB · kata kunci: **digger**
+  > Category: 4K - Seeders: 150 - Leechers: 11
+- **[Digger 2026 2160p WEB-DL DDP5 1 SDR H265-AOC](https://www.torrentleech.org/rss/download/241915713/6d95fb188e79ce16f8e5/Digger.2026.2160p.WEB-DL.DDP5.1.SDR.H265-AOC.torrent)** — TorrentLeech · 29 Dec 23:27 WIB · kata kunci: **digger**
+  > Category: 4K - Seeders: 24 - Leechers: 2
+- **[Digger 2026 1080p WEBRip Opus 5 1 x265-Lootera](https://www.torrentleech.org/rss/download/241915659/6d95fb188e79ce16f8e5/Digger.2026.1080p.WEBRip.Opus.5.1.x265-Lootera.torrent)** — TorrentLeech · 29 Dec 22:35 WIB · kata kunci: **digger**
+  > Category: WEBRip - Seeders: 42 - Leechers: 0
 
 ---
 💀 Feed diduga mati (gagal ≥3 run beruntun): CNN Indonesia — Nasional, The Conversation Indonesia, detikcom — periksa/ganti URL-nya.
